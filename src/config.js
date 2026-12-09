@@ -9,7 +9,7 @@ export const wedding = {
   media: {
     music: "/media/a-thousand-years.mp3",
     chapterVideo: "/media/chapter-background.mp4",
-    film: "/media/our-film.mp4",
+    film: "https://www.youtube.com/embed/oQcHUCNkp0s",
   },
   mapEmbed:
     "https://maps.google.com/maps?q=Waves%20Club%20Vadodara%20%4022.2865618%2C73.1319254&z=16&output=embed",
