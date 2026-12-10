@@ -189,7 +189,7 @@ export const wedding = {
       number: "01",
       label: "OUR WEDDING DAY",
       date: "2nd February 2027",
-      time: "To be announced",
+      times: ["Varghodo time: 5 PM", "Hastamedap time: 8 PM"],
       art: "/event-wedding.png",
       description:
         "Join us as we begin our forever, surrounded by your love and blessings.",
